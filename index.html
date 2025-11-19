@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio – Lalla Sanogo</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+
+<body>
+
+<!-- ========================= NAVBAR ========================= -->
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm fixed-top">
+
+    <div class="container px-4">
+
+        <a class="navbar-brand fw-bold text-primary" href="#accueil">Portfolio</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav" aria-controls="navbarNav"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse text-center" id="navbarNav">
+            <ul class="navbar-nav ms-auto fw-semibold small">
+                <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+                <li class="nav-item"><a class="nav-link" href="#competence">Compétences</a></li>
+                <li class="nav-item"><a class="nav-link" href="#realisation">Réalisations</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<!-- ========================= HERO / ACCUEIL ========================= -->
+<section id="accueil" class="py-5 mt-5">
+    <div class="container px-5">
+        <div class="row align-items-center gx-5">
+
+            <!-- PHOTO AVEC FOND ROSE -->
+            <div class="col-lg-5 text-center">
+                <div class="photo-wrapper">
+                    <img src="assets/profile.png" class="photo-profil">
+                </div>
+            </div>
+
+
+           <!-- ==== Colonne Texte ==== -->
+           <div class="col-lg-7 mt-4 mt-lg-0">
+    
+        <!-- NOM -->
+        <h1 class="name-title">Lalla Sanogo</h1>
+
+        <!-- Phrase animée customisée -->
+        <h6 class="text-dark mt-2">
+        <span id="typed" class="typed-title"></span><span class="cursor">|</span>
+          </h6>
+
+           <!-- Description -->
+           <p class="mt-3 hero-description">
+            Étudiante en informatique à l’Université de Moncton, passionnée par le développement web, 
+            la cybersécurité, l’analyse de données et la conception de systèmes.<br>
+            Mes projets m’ont permis d’explorer le développement complet : frontend, backend, 
+            réseaux et bases de données.
+          </p>
+         </div>
+           </div>
+
+    </div>
+</section>
+
+<!-- ========================= SECTION PROJETS ========================= -->
+<section id="projects" class="py-5">
+    <div class="container px-5">
+
+        <div class="text-center mb-5 reveal">
+            <h2 class="fw-bold display-6">
+                <span class="text-gradient">Mes projets</span>
+            </h2>
+            <p class="text-muted">
+                Quelques projets académiques et personnels illustrant mes compétences techniques.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- PROJET 1 -->
+            <div class="col-md-4 reveal">
+                <div class="custom-project-card shadow-sm">
+                    <img src="assets/conceptionbd.png" class="project-thumb" alt="">
+                    <div class="project-content">
+                        <h5 class="fw-bold">Conception d'une base de données</h5>
+                        <p>Modélisation complète, relations, clés et requêtes SQL optimisées.</p>
+
+                        <div class="project-tags">
+                            <span>SQL</span>
+                            <span>BD</span>
+                            <span>Modélisation</span>
+                        </div>
+
+                        <button class="btn project-btn mt-3"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProjet1">
+                            Voir le projet
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJET 2 -->
+            <div class="col-md-4 reveal">
+                <div class="custom-project-card shadow-sm">
+                    <img src="assets/simulation.png" class="project-thumb" alt="">
+                    <div class="project-content">
+                        <h5 class="fw-bold">Simulation réseau Cisco</h5>
+                        <p>Réseau LAN : routeur, switch, VLAN, serveur et configuration IP.</p>
+
+                        <div class="project-tags">
+                            <span>Cisco</span>
+                            <span>Packet Tracer</span>
+                            <span>Réseau</span>
+                        </div>
+
+                        <button class="btn project-btn mt-3"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProjet2">
+                            Voir le projet
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJET 3 -->
+            <div class="col-md-4 reveal">
+                <div class="custom-project-card shadow-sm">
+                    <img src="assets/reseauvirtuel.png" class="project-thumb" alt="">
+                    <div class="project-content">
+                        <h5 class="fw-bold">Réseau Virtualisé (Oracle VM)</h5>
+                        <p>Machines virtuelles, routage, NAT / Host-Only et communication interne.</p>
+
+                        <div class="project-tags">
+                            <span>VirtualBox</span>
+                            <span>VM</span>
+                            <span>Réseau</span>
+                        </div>
+
+                        <button class="btn project-btn mt-3"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProjet3">
+                            Voir le projet
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ========================= MODAL PROJET 1 ========================= -->
+    <div class="modal fade" id="modalProjet1" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body text-center pb-5">
+                    <h3 class="fw-bold">Conception d'une base de données</h3>
+
+                    <img src="assets/conceptionbd.png" class="img-fluid rounded mb-4">
+
+                    <p class="text-muted px-4">
+                        Conception d'une base de données relationnelle complète : schéma, clés, relations,
+                        modèles conceptuels et logiques, contraintes d’intégrité et requêtes SQL complexes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================= MODAL PROJET 2 ========================= -->
+    <div class="modal fade" id="modalProjet2" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body text-center pb-5">
+                    <h3 class="fw-bold">Simulation réseau Cisco</h3>
+
+                    <img src="assets/simulation.png" class="img-fluid rounded mb-4">
+
+                    <p class="text-muted px-4">
+                        Simulation d’un réseau LAN avec routeur, switch, serveur et segmentation VLAN.
+                        Tests de connectivité, configuration IP, routage statique et sécurité réseau.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================= MODAL PROJET 3 ========================= -->
+    <div class="modal fade" id="modalProjet3" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body text-center pb-5">
+                    <h3 class="fw-bold">Réseau Virtualisé (Oracle VM)</h3>
+
+                    <img src="assets/reseauvirtuel.png" class="img-fluid rounded mb-4">
+
+                    <p class="text-muted px-4">
+                        Mise en place d’un réseau local virtualisé sous VirtualBox avec plusieurs VMs,
+                        différents modes d’adressage réseau (NAT, Host-Only, interne), routage et tests
+                        de communication entre systèmes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  </section>
+  <!-- ========================= SECTION COMPÉTENCES ========================= -->
+  <section id="competence" class="py-5 ">
+    <div class="container px-5">
+
+        <div class="text-center mb-5 reveal">
+            <h2 class="fw-bold display-6">
+                <span class="text-gradient">Mes compétences</span>
+            </h2>
+            <p class="text-muted">Technologies, outils et environnements que je maîtrise.</p>
+        </div>
+
+        <!-- ===== LANGAGES & DÉVELOPPEMENT ===== -->
+        <h4 class="fw-bold mb-3 text-primary reveal">Langages & Développement Web</h4>
+
+        <div class="tech-carousel reveal">
+            <div class="tech-track">
+
+                <div class="tech-item"><img src="assets/html.png"><span>HTML</span></div>
+                <div class="tech-item"><img src="assets/css.png"><span>CSS</span></div>
+                <div class="tech-item"><img src="assets/js.png"><span>JavaScript</span></div>
+                <div class="tech-item"><img src="assets/c.png"><span>C</span></div>
+                <div class="tech-item"><img src="assets/cpp.png"><span>C++</span></div>
+                <div class="tech-item"><img src="assets/php.png"><span>PHP</span></div>
+                <div class="tech-item"><img src="assets/react.png"><span>React.js</span></div>
+                <div class="tech-item"><img src="assets/node.png"><span>Node.js</span></div>
+
+                <!-- Duplication for infinite scroll -->
+                <div class="tech-item"><img src="assets/html.png"><span>HTML</span></div>
+                <div class="tech-item"><img src="assets/css.png"><span>CSS</span></div>
+                <div class="tech-item"><img src="assets/js.png"><span>JavaScript</span></div>
+                <div class="tech-item"><img src="assets/c.png"><span>C</span></div>
+                <div class="tech-item"><img src="assets/cpp.png"><span>C++</span></div>
+                <div class="tech-item"><img src="assets/php.png"><span>PHP</span></div>
+                <div class="tech-item"><img src="assets/react.png"><span>React.js</span></div>
+                <div class="tech-item"><img src="assets/node.png"><span>Node.js</span></div>
+
+            </div>
+        </div>
+
+        <!-- Progress Bars -->
+        <div class="mt-4 reveal">
+            <div class="d-flex justify-content-between">
+                <span>Front-end</span><span>80%</span>
+            </div>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-primary" data-value="80"></div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+                <span>Back-end</span><span>70%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar bg-primary" data-value="70"></div>
+            </div>
+        </div>
+
+        <!-- ===== ENVIRONNEMENTS & OUTILS ===== -->
+        <h4 class="fw-bold mt-5 mb-3 text-primary reveal">Environnements & Outils</h4>
+
+        <div class="tech-carousel reveal">
+            <div class="tech-track">
+
+                <div class="tech-item"><img src="assets/vscode.png"><span>VS Code</span></div>
+                <div class="tech-item"><img src="assets/wamp.png"><span>WAMP</span></div>
+                <div class="tech-item"><img src="assets/github.png"><span>GitHub</span></div>
+                <div class="tech-item"><img src="assets/virtualBox.png"><span>VirtualBox</span></div>
+                <div class="tech-item"><img src="assets/cisco.png"><span>Packet Tracer</span></div>
+
+                <!-- Duplicate -->
+                <div class="tech-item"><img src="assets/vscode.png"><span>VS Code</span></div>
+                <div class="tech-item"><img src="assets/wamp.png"><span>WAMP</span></div>
+                <div class="tech-item"><img src="assets/github.png"><span>GitHub</span></div>
+                <div class="tech-item"><img src="assets/virtualBox.png"><span>VirtualBox</span></div>
+                <div class="tech-item"><img src="assets/cisco.png"><span>Packet Tracer</span></div>
+
+            </div>
+        </div>
+
+        <!-- Progress Tools -->
+        <div class="mt-4 reveal">
+            <div class="d-flex justify-content-between">
+                <span>Maîtrise des outils</span><span>75%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar bg-success" data-value="75"></div>
+            </div>
+        </div>
+
+        <!-- ===== BASES DE DONNÉES & MODÉLISATION ===== -->
+        <h4 class="fw-bold mt-5 mb-3 text-primary reveal">Bases de données & Modélisation</h4>
+
+        <div class="tech-carousel reveal">
+            <div class="tech-track">
+
+                <div class="tech-item"><img src="assets/sql.png"><span>SQL</span></div>
+                <div class="tech-item"><img src="assets/oracle.png"><span>Oracle</span></div>
+                <div class="tech-item"><img src="assets/uml.png"><span>UML</span></div>
+
+                <!-- Duplicate -->
+                <div class="tech-item"><img src="assets/sql.png"><span>SQL</span></div>
+                <div class="tech-item"><img src="assets/oracle.png"><span>Oracle</span></div>
+                <div class="tech-item"><img src="assets/uml.png"><span>UML</span></div>
+
+            </div>
+        </div>
+
+        <!-- Progress BD -->
+        <div class="mt-4 reveal">
+            <div class="d-flex justify-content-between">
+                <span>Conception BD</span><span>85%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar bg-info" data-value="85"></div>
+            </div>
+        </div>
+
+    </div>
+ </section>
+
+
+ <!-- ========================= SECTION RÉALISATIONS ========================= -->
+ <!-- ========================= SECTION RÉALISATIONS ========================= -->
+ <section id="realisation" class="py-5 ">
+    <div class="container px-5">
+
+        <div class="text-center mb-5 reveal">
+            <h2 class="fw-bold display-6">
+                <span class="text-gradient">Réalisations et distinctions</span>
+            </h2>
+            <p class="text-muted">
+                Voici quelques distinctions obtenues durant mon parcours académique et technique.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- CARD 1 -->
+            <div class="col-md-6 reveal">
+                <div class="card border-0 shadow-lg overflow-hidden rounded-4">
+                    <div class="ratio ratio-16x9">
+                        <img src="assets/database_challenge.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                    </div>
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold mb-2"> 1er Prix — Database Challenge</h5>
+                        <p class="text-muted mb-3">
+                            Conception complète d’une application de gestion de librairie lors d’un concours universitaire.
+                        </p>
+                        <div class="small">
+                            <span class="badge bg-primary me-1">SQL</span>
+                            <span class="badge bg-primary me-1">Modélisation</span>
+                            <span class="badge bg-primary me-1">PHP</span>
+                            <span class="badge bg-primary">Frontend</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col-md-6 reveal">
+                <div class="card border-0 shadow-lg overflow-hidden rounded-4">
+                    <div class="ratio ratio-16x9">
+                        <img src="assets/siteweb_challenge.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                    </div>
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold mb-2"> 3ᵉ Prix — Site Web Challenge</h5>
+                        <p class="text-muted mb-3">
+                            Création d’un site statique professionnel dans le cadre d’un concours technologique.
+                        </p>
+                        <div class="small">
+                            <span class="badge bg-dark me-1">HTML</span>
+                            <span class="badge bg-dark me-1">CSS</span>
+                            <span class="badge bg-dark">UX/UI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- ========================= SECTION CONTACT ========================= -->
+<section id="contact" class="py-5">
+    <div class="container px-5">
+        <div class="text-center mb-5 reveal">
+            <h2 class="fw-bold display-6"><span class="text-gradient">Contact</span></h2>
+            <p class="text-muted">Je suis disponible pour des collaborations, des stages et projets informatiques.</p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <!-- FORMULAIRE AVEC FOND FLEURS FLOU -->
+                <div class="contact-card shadow-sm rounded-4 p-4 p-md-5">
+                   <div class="social-links mt-3">
+
+    <!-- Gmail -->
+    <a href="mailto:Lallasanogo1234@gmail.com" class="social-icon">
+        <i class="bi bi-envelope-fill"></i>
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://ca.linkedin.com/in/lalla-sanogo-a1123b370" target="_blank" class="social-icon">
+        <i class="bi bi-linkedin"></i>
+    </a>
+
+    <!-- GitHub -->
+    <a href="https://github.com/ton-profil" target="_blank" class="social-icon">
+        <i class="bi bi-github"></i>
+    </a>
+
+</div>
+
+
+                    <!-- Form -->
+                    <form>
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" id="name" placeholder="Votre nom" />
+                            <label for="name">Nom complet</label>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="email" placeholder="name@example.com" />
+                            <label for="email">Adresse courriel</label>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <textarea class="form-control" placeholder="Votre message" id="message" style="height: 120px"></textarea>
+                            <label for="message">Message</label>
+                        </div>
+
+                        <button class="btn contact-btn w-100 py-2" type="submit">Envoyer</button>
+                    </form>
+
+                </div>
+                <!-- FIN FORMULAIRE -->
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ========================= SCRIPTS ========================= -->
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Smooth Scroll -->
+<script>
+document.querySelectorAll('a.nav-link').forEach(link => {
+    link.addEventListener('click', function(e){
+        if(this.hash){
+            e.preventDefault();
+            document.querySelector(this.hash).scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    });
+});
+</script>
+
+<!-- Typed.js (animation texte) -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+new Typed("#typed", {
+    strings: [
+        "Développeuse Web",
+        "Étudiante en Informatique",
+        "Passionnée de Cybersécurité",
+        "Créatrice d’applications"
+    ],
+    typeSpeed: 50,
+    backSpeed: 35,
+    loop: true
+});
+</script>
+
+<!-- Reveal animation fade + slide -->
+<script>
+const elements = document.querySelectorAll(".reveal");
+function revealOnScroll() {
+    elements.forEach(el => {
+        const pos = el.getBoundingClientRect().top;
+        if (pos < window.innerHeight - 120) {
+            el.classList.add("active");
+        }
+    });
+}
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+</script>
+
+<!-- Progress Bars Animation -->
+<script>
+document.addEventListener("scroll", function () {
+    document.querySelectorAll(".progress-bar").forEach(bar => {
+        const value = bar.getAttribute("data-value");
+        if (bar.getBoundingClientRect().top < window.innerHeight) {
+            bar.style.width = value + "%";
+        }
+    });
+});
+</script>
+
+</body>
+</html>
+
